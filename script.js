@@ -1,4 +1,4 @@
-// Ждём, пока страница полностью загрузится
+
 document.addEventListener('DOMContentLoaded', function() {
 
     // Находим кнопку «Записаться» по классу
